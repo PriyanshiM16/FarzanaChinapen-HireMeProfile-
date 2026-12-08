@@ -39,3 +39,7 @@ h1 {
   border: 3px solid #FFF8F0;
   margin-bottom: 16px;
 }
+
+.softskills.box {
+float: right;
+} 
