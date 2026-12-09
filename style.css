@@ -40,6 +40,14 @@ h1 {
   margin-bottom: 16px;
 }
 
+.skills-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.hardskills-box,
 .softskills-box {
-float: right;
-} 
+  flex: 1 1 240px;
+}
